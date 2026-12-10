@@ -10,3 +10,7 @@ authors:
 doi: "10.5281/zenodo.23940664"
 license: "Apache-2.0"
 repository-code: "https://github.com/BenFrohman/torus-fourier-ns-lemmas"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.23940663
+    description: 'Zenodo concept DOI (all versions): Fourier Lemmas on the Three-Torus: Heat Smoothing, the L2 Strain Identity, and the Curl of the Energy Derivative, Formalised in Lean 4'
