@@ -4,6 +4,17 @@
 
 [![lean.yml](https://github.com/BenFrohman/torus-fourier-ns-lemmas/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/BenFrohman/torus-fourier-ns-lemmas/actions/workflows/lean.yml)
 
+## Current official CI kernel certificate
+
+[certificates/kernel-certificate-run47162089391-e36a64da/](certificates/kernel-certificate-run47162089391-e36a64da/) holds the unmodified CI artifact from [run 47162089391](https://github.com/BenFrohman/torus-fourier-ns-lemmas/actions/runs/47162089391) on commit `e36a64da` (main), whose Lean sources match this branch. Quoted from its files:
+- `lean-toolchain: leanprover/lean4:v4.30.0-rc1`
+- `Build completed successfully (8279 jobs).`
+- `RESULT: 0 hits`
+- `AUDIT PASS: 250 theorems in 14 modules depend only on propext, Classical.choice, Quot.sound (or on no axioms)`
+- `RESULT: 15 of 15 modules replayed through the kernel, 0 failures`
+
+The earlier certificate files in `certificates/` (run 43937048203) are kept unchanged as history.
+
 ## Kernel certificate
 
 [certificates/CERTIFICATE.md](certificates/CERTIFICATE.md): commit `0d6d7e8`, `leanprover/lean4:v4.30.0-rc1`. `lake build` passes; the sorry/axiom scan finds 0 hits; **250 theorems depend only on `propext`, `Classical.choice`, `Quot.sound`**; 15 of 15 modules replayed through the kernel, 0 failures ([CI run](https://github.com/BenFrohman/torus-fourier-ns-lemmas/actions/runs/43937048203)).
@@ -235,3 +246,9 @@ What is proved vs. conditional: Results under "Proved" and the added sections ar
 ## Citation
 
 Cite this work with [`CITATION.cff`](CITATION.cff) (GitHub's "Cite this repository" button). Zenodo DOI: [10.5281/zenodo.23940664](https://doi.org/10.5281/zenodo.23940664).
+
+## Zenodo records: current versions
+
+Zenodo records cited above or linking to this repository, with their concept DOI and the current version on Zenodo. Version DOIs cited elsewhere in this README for a specific earlier version are left as they were.
+
+- Fourier Lemmas on the Three-Torus: Heat Smoothing, the L2 Strain Identity, and the Curl of the Energy Derivative, Formalised in Lean 4: concept DOI (all versions) [10.5281/zenodo.23905382](https://doi.org/10.5281/zenodo.23905382); current version v1.0.1.1 (2026-11-02) [10.5281/zenodo.23905428](https://doi.org/10.5281/zenodo.23905428).
